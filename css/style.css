@@ -115,3 +115,5 @@ footer b{font:800 20px var(--serif);color:#f6ecd9}
 /* sticky buy bar */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:rgba(43,26,18,.97);color:#f6ecd9;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center;transform:translateY(110%);transition:transform .3s}
 .bar.on{transform:none}.bar span{font-size:14px;line-height:1.2}.bar span b{display:block;font:800 22px var(--serif);color:var(--gold)}
+
+footer .brand{width:150px;height:auto;border-radius:14px;margin-bottom:14px}

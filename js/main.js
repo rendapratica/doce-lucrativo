@@ -14,4 +14,7 @@ calc();
 var bar=$("bar"),h=document.querySelector(".hero");
 function s(){bar.classList.toggle("on",window.scrollY>h.offsetHeight*.8)}
 addEventListener("scroll",s,{passive:true});s();
+/* repassa ?src=... da página para o checkout da Hotmart (rastreio por canal) */
+try{var src=new URLSearchParams(location.search).get("src");
+if(src){document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){a.href+=(a.href.indexOf("?")>-1?"&":"?")+"src="+encodeURIComponent(src)})}}catch(e){}
 })();
